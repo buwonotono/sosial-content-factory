@@ -1,0 +1,6 @@
+# Renderer dasar lokal (opsional)
+Memerlukan Python 3, Pillow, ffmpeg, ffprobe. Script bukan server dan tidak mengunggah apa pun. Dalam runtime yang bisa mengakses script dan bahan mentah, buat JSON scene plan dengan path lokal yang benar; gunakan hanya sumber yang berizin. Contoh:
+```json
+{"width":1080,"height":1920,"scenes":[{"type":"photo","source":"/mnt/data/foto.jpg","duration":4,"text":"Ada cerita yang belum selesai."},{"type":"video","source":"/mnt/data/klip.mp4","start":2,"duration":5,"text":"Baca kelanjutannya"},{"type":"card","duration":3,"text":"Baca sekarang"}]}
+```
+Jalankan `python scripts/render.py plan.json /mnt/data/reels.mp4`. Untuk satu foto/story/feed, gunakan output PNG (satu scene photo/card). Video menyimpan audio asli bila ada, dan menambah kanal diam untuk scene tanpa audio; script tidak otomatis membuat musik atau subtitle. Tidak ada watermark. Renderer menggunakan fit/crop aman dengan latar gelap dan teks overlay. Pilih font yang tersedia atau path font dengan hak pakai (`font` opsional). Buat subtitle sebagai overlay scene terpisah atau pakai SRT FFmpeg jika sudah diverifikasi; jangan gunakan teks hook sebagai transkrip. Inspeksi file, frame sampel, dan audio sesudah render. Untuk edit kompleks, pakai alat yang sesuai; script ini hanya jalur dasar. Jangan menyatakan dapat menggunakan script ketika runtime tidak tersedia.
