@@ -1,0 +1,39 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "social-content-factory",
+  "version": "1.0.0",
+  "description": "Pabrik konten sosial dari foto, video atau caption, dengan radar pedoman platform, produksi media, copywriting dan audit kualitas.",
+  "author": {
+    "name": "TONOBUWONO"
+  },
+  "keywords": [
+    "reels",
+    "story",
+    "social-media",
+    "caption",
+    "hashtags",
+    "video",
+    "content-creation"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Social Content Factory",
+        "shortDescription": "Pabrik konten siap publikasi",
+        "longDescription": "Olah bahan mentah menjadi paket Reels, Story, Shorts dan postingan dengan caption, tagar, pemeriksaan panduan terbaru, serta ekspor visual/video ketika alat tersedia.",
+        "developerName": "TONOBUWONO",
+        "category": "Productivity",
+        "capabilities": [
+          "Interactive"
+        ],
+        "defaultPrompt": [
+          "Olah bahan yang saya unggah menjadi konten siap publikasi.",
+          "Buat Reels dan Story dari foto atau video ini.",
+          "Optimalkan caption dan tagar untuk audiens Indonesia."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
